@@ -1,0 +1,11 @@
+# Licensed data must never be committed
+data/
+Data/
+*.db
+*.db-shm
+*.db-wal
+*.mallet
+*.csv
+*.xml
+__pycache__/
+.ipynb_checkpoints/
