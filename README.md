@@ -2,6 +2,8 @@
 
 Text processing code from my bachelor's thesis in statistics at Lund University (2026).
 
+The full thesis is available in [`thesis.pdf`](thesis.pdf).
+
 ## Research question
 Does sentiment from Swedish business news improve out-of-sample volatility forecasts for the OMXS30 index in a GARCH-MIDAS model, compared with a model that uses realised volatility?
 
