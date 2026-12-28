@@ -1,0 +1,25 @@
+Nyheter:
+
+Example company raises its profit
+Example Newspaper, 2000-01-03
+Sida 4
+Publicerat i print. 
+
+This is a made-up article that only shows the file format. The example company
+reports a higher profit than expected and says that demand has been strong during
+the year. The board proposes a higher dividend to shareholders, while the chief
+executive warns of an uncertain market ahead.
+
+© Example Newspaper
+==============================================================
+Stock market worries after rate decision
+Example Newspaper, 2000-01-04
+Sida 6
+Publicerat på webb. 
+
+This article is also entirely made up. The stock market fell on Tuesday after the
+interest rate decision caused concern among investors. Several companies dropped
+sharply, and analysts believe that the uncertainty may last through the spring
+before the market stabilises and confidence gradually returns.
+
+© Example Newspaper

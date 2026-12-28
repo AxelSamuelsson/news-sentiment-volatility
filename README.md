@@ -31,6 +31,13 @@ The GARCH-MIDAS estimation in MATLAB is not included, as it builds on a code ske
 ## Data
 The news articles and market data are licensed (Retriever, Bloomberg) and are not included. Step 4 also needs a list of surnames from Statistics Sweden (SCB), one per line, as `data/namnscb.txt`. The SenSALDO lexicon can be downloaded from [Språkbanken Text](https://spraakbanken.gu.se/en/resources/sensaldo).
 
+## Input format
+Step 1 reads plain-text news exports, with articles separated by a line of `=` characters. `sample_export.txt` shows the structure with two made-up articles. The real exports are in Swedish, so the markers the parser looks for (`Nyheter:`, `Sida`, `Publicerat i print.`) are kept in Swedish:
+
+```bash
+python 01_import_articles.py sample_export.txt --db data/sample.db
+```
+
 ## How to run
 Requires Python 3.10+ and [MALLET](https://mimno.github.io/Mallet/).
 
